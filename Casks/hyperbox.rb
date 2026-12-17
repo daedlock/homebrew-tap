@@ -19,7 +19,7 @@ cask "hyperbox" do
 
   # The app updates itself (Velopack).
   auto_updates true
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Hyperbox.app"
 
