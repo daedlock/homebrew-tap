@@ -3,9 +3,9 @@
 cask "hyperbox" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.74"
-  sha256 arm:   "02bcc3131cb7160c2365e1579e19ccd75387f2b76bcecf86731e7377698f4873",
-         intel: "9e19440da2ce70059f6f7c4873f9475a979551dbc52b37c56910121db516836e"
+  version "0.1.75"
+  sha256 arm:   "92eb7b9c3d0393f8179f03de4c0f299657227a6affa1dd74652e7e5130054be3",
+         intel: "16fa585d3bdc566911392f1171ed0f8f88c1f3ab8c8085ee9bd8b88eac817333"
 
   url "https://github.com/daedlock/hyperbox/releases/download/v#{version}/Hyperbox-#{version}-macos-#{arch}.dmg"
   name "Hyperbox"
